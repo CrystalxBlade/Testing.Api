@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "HLyBYp3Y1q2wXq8Tr8iQJe5gcBcUZiBXsENk1jzDg3g=",
+  "Source": "Testing.Api",
+  "BasePath": "_content/Testing.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
