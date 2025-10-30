@@ -26,3 +26,4 @@ D:\ASP.NET\Testing\Testing.Api\obj\Debug\net9.0\refint\Testing.Api.dll
 D:\ASP.NET\Testing\Testing.Api\obj\Debug\net9.0\Testing.Api.pdb
 D:\ASP.NET\Testing\Testing.Api\obj\Debug\net9.0\Testing.Api.genruntimeconfig.cache
 D:\ASP.NET\Testing\Testing.Api\obj\Debug\net9.0\ref\Testing.Api.dll
+D:\ASP.NET\Testing\Testing.Api\obj\Debug\net9.0\Testing.Api.sourcelink.json
